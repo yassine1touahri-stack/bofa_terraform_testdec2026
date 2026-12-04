@@ -1,0 +1,9 @@
+os_image = "ami-07c7e8b60dec8165c"
+vm_key_name = "ashu-datadog"
+vm_name = "yassine-day2-vm"
+vm_size = "t2.nano"
+vpc_info = "vpc-0fc2423d09f6affec"
+vpc_subnet_range = "172.31.48.48/28"
+vpc_subnet_name = "yassine_subnet"
+vpc_public_ip = true
+aws_key_name="yassine_bofa_key"
